@@ -13,9 +13,9 @@ tags: ["tool", "drive"]
 
 1. 打开浏览器，访问 OpenList 的 GitHub 仓库主页：
 
-    ```text
-    https://github.com/OpenListTeam/OpenList
-    ```
+```text
+https://github.com/OpenListTeam/OpenList
+```
 
 ![OpenList GitHub 仓库主页](assets/OpenList-9bf53a32.png)
 
@@ -38,9 +38,9 @@ tags: ["tool", "drive"]
 
 1. 在非系统盘（如 D 盘或 E 盘）创建一个空文件夹，例如：
 
-    ```text
-    D:\OpenList
-    ```
+```text
+D:\OpenList
+```
 
     > 建议不要放在桌面或 C 盘，避免因系统重装或权限问题导致数据丢失。
 
@@ -50,10 +50,10 @@ tags: ["tool", "drive"]
 
     解压完成后，文件夹内应至少包含：
 
-    ```text
-    D:\OpenList\
-    └── openlist.exe
-    ```
+```text
+D:\OpenList\
+└── openlist.exe
+```
 
 ![解压后的 openlist.exe](assets/OpenList-6da7f67e.png)
 
@@ -104,14 +104,14 @@ pause
 
 3. 紧接着，OpenList 服务启动，终端会显示如下关键信息：
 
-    ```text
-    IPv4 Address: 192.168.1.187
-    Subnet Mask: 255.255.255.0
-    Default Gateway: 192.168.1.1
+```text
+IPv4 Address: 192.168.1.187
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.1.1
 
-    Successfully created the admin user and the initial password is: uPTYcYYA
-    start HTTP server @ 0.0.0.0:5244
-    ```
+Successfully created the admin user and the initial password is: uPTYcYYA
+start HTTP server @ 0.0.0.0:5244
+ ```
 
     **请务必记录以下两项内容：**
 
@@ -124,15 +124,15 @@ pause
 
 1. 打开浏览器，在地址栏输入：
 
-    ```text
-    http://127.0.0.1:5244
-    ```
+```text
+http://127.0.0.1:5244
+```
 
     或使用局域网 IP（同一网络下的其他设备也可访问）：
 
-    ```text
-    http://192.168.1.187:5244
-    ```
+```text
+http://192.168.1.187:5244
+```
 
 2. 进入登录页面后，输入：
 
